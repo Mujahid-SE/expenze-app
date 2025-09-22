@@ -13,7 +13,11 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(fontFamily: "Inter"),
 
-      home: Scaffold(body: Center(child: Text("Hello"))),
+      home: Scaffold(
+        body: Center(
+          child: Text("Hello Flutter", style: TextStyle(fontSize: 20)),
+        ),
+      ),
     );
   }
 }
